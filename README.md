@@ -4,8 +4,7 @@ I'm a software engineer, a father of four, and resident of Portland, Oregon.
 
 **Open Source**
 
-I currently work with [@huggingface](https://github.com/huggingface) on open-source AI, 
-helping developers bring models directly to users—on their own devices, on their own terms.
+I currently work at [@Increase](https://github.com/increase), a banking infrastructure company.
 
 Previously, 
 I founded [NSHipster](https://nshipster.com) 
